@@ -1,0 +1,20 @@
+{
+  "mcpServers": {
+    "far_research_assistant": {
+      "command": "python",
+      "args": ["mcp_project_far/research_server.py"]
+    },
+    "filesystem": {
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-filesystem", "C:/Users/ffarh/OneDrive/Desktop/langgraph/MCP"]
+    },
+    "fetch": {
+      "command": "python",
+      "args": ["-m", "mcp_server_fetch"]
+    },
+    "memory": {
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-memory"]
+    }
+  }
+}
