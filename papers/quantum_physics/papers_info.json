@@ -7,5 +7,41 @@
     "summary": "We discuss the recently proposed quantum action - its interpretation, its\nmotivation, its mathematical properties and its use in physics: quantum\nmechanical tunneling, quantum instantons and quantum chaos.",
     "pdf_url": "http://arxiv.org/pdf/quant-ph/0302169v1",
     "published": "2003-02-21"
+  },
+  "2406.11613v1": {
+    "title": "Lecture Notes on Quantum Algorithms in Open Quantum Systems",
+    "authors": [
+      "Matteo Carlesso"
+    ],
+    "summary": "These lecture notes aim to provide a clear and comprehensive introduction to\nusing open quantum system theory for quantum algorithms. The main arguments are\nVariational Quantum Algorithms, Quantum Error Correction, Dynamical Decoupling\nand Quantum Error Mitigation.",
+    "pdf_url": "http://arxiv.org/pdf/2406.11613v1",
+    "published": "2024-06-17"
+  },
+  "1212.4177v1": {
+    "title": "Quantum spherical model",
+    "authors": [
+      "I. Lyberg"
+    ],
+    "summary": "We define a \"quantum spherical model\", a quantum lattice model.",
+    "pdf_url": "http://arxiv.org/pdf/1212.4177v1",
+    "published": "2012-12-17"
+  },
+  "1504.03207v1": {
+    "title": "Can classical physics agree with quantum physics on quantum phenomena?",
+    "authors": [
+      "Michele Marrocco"
+    ],
+    "summary": "Classical physics fails where quantum physics prevails. This common\nunderstanding applies to quantum phenomena that are acknowledged to be beyond\nthe reach of classical physics. Here, we make an attempt at weakening this\nsolid belief that classical physics is unfit to explain the quantum world. The\ntrial run is the quantization of the free radiation field that will be\naddressed by following a strategy that is free from operators or\nquantum-mechanical concepts",
+    "pdf_url": "http://arxiv.org/pdf/1504.03207v1",
+    "published": "2015-04-13"
+  },
+  "2208.08064v1": {
+    "title": "The Physics of Quantum Information",
+    "authors": [
+      "John Preskill"
+    ],
+    "summary": "Rapid ongoing progress in quantum information science makes this an apt time\nfor a Solvay Conference focused on The Physics of Quantum Information. Here I\nreview four intertwined themes encompassed by this topic: Quantum computer\nscience, quantum hardware, quantum matter, and quantum gravity. Though the time\nscale for broad practical impact of quantum computation is still uncertain, in\nthe near future we can expect noteworthy progress toward scalable\nfault-tolerant quantum computing, and discoveries enabled by programmable\nquantum simulators. In the longer term, controlling highly complex quantum\nmatter will open the door to profound scientific advances and powerful new\ntechnologies.",
+    "pdf_url": "http://arxiv.org/pdf/2208.08064v1",
+    "published": "2022-08-17"
   }
 }

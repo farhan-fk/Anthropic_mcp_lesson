@@ -14,5 +14,32 @@
     "summary": "Quantitative chemistry plays a fundamental role in chemistry research,\nenabling precise predictions of molecular properties, reaction outcomes, and\nmaterial behaviors. While large language models (LLMs) have shown promise in\nchemistry-related tasks, their ability to perform rigorous, step-by-step\nquantitative reasoning remains underexplored. To fill this blank, we propose\nQCBench, a Quantitative Chemistry benchmark comprising 350 computational\nchemistry problems across 7 chemistry subfields (analytical chemistry,\nbio/organic chemistry, general chemistry, inorganic chemistry, physical\nchemistry, polymer chemistry and quantum chemistry), categorized into three\nhierarchical tiers-basic, intermediate, and expert-to systematically evaluate\nthe mathematical reasoning abilities of large language models (LLMs). Designed\nto minimize shortcuts and emphasize stepwise numerical reasoning, each problem\nfocuses on pure calculations rooted in real-world chemical vertical fields.\nQCBench enables fine-grained diagnosis of computational weaknesses, reveals\nmodel-specific limitations across difficulty levels, and lays the groundwork\nfor future improvements such as domain adaptive fine-tuning or multi-modal\nintegration. Evaluations on 19 LLMs demonstrate a consistent performance\ndegradation with increasing task complexity, highlighting the current gap\nbetween language fluency and scientific computation accuracy.",
     "pdf_url": "http://arxiv.org/pdf/2508.01670v1",
     "published": "2025-08-03"
+  },
+  "2508.01670v2": {
+    "title": "QCBench: Evaluating Large Language Models on Domain-Specific Quantitative Chemistry",
+    "authors": [
+      "Jiaqing Xie",
+      "Weida Wang",
+      "Ben Gao",
+      "Zhuo Yang",
+      "Haiyuan Wan",
+      "Shufei Zhang",
+      "Tianfan Fu",
+      "Yuqiang Li"
+    ],
+    "summary": "Quantitative chemistry is central to modern chemical research, yet the\nability of large language models (LLMs) to perform its rigorous, step-by-step\ncalculations remains underexplored. To fill this blank, we propose QCBench, a\nQuantitative Chemistry oriented benchmark comprising 350 computational\nchemistry problems across 7 chemistry subfields, which contains analytical\nchemistry, bio/organic chemistry, general chemistry, inorganic chemistry,\nphysical chemistry, polymer chemistry and quantum chemistry. To systematically\nevaluate the mathematical reasoning abilities of large language models (LLMs),\nthey are categorized into three tiers: easy, medium, and difficult. Each\nproblem, rooted in realistic chemical scenarios, is structured to prevent\nheuristic shortcuts and demand explicit numerical reasoning. QCBench enables\nfine-grained diagnosis of computational weaknesses, reveals model-specific\nlimitations across difficulty levels, and lays the groundwork for future\nimprovements such as domain-adaptive fine-tuning or multi-modal integration.\nEvaluations on 24 LLMs demonstrate a consistent performance degradation with\nincreasing task complexity, highlighting the current gap between language\nfluency and scientific computation accuracy. Code for QCBench is available at\nhttps://github.com/jiaqingxie/QCBench.",
+    "pdf_url": "http://arxiv.org/pdf/2508.01670v2",
+    "published": "2025-08-03"
+  },
+  "1806.02690v2": {
+    "title": "Guest Editorial: Special Topic on Data-enabled Theoretical Chemistry",
+    "authors": [
+      "Matthias Rupp",
+      "O. Anatole von Lilienfeld",
+      "Kieron Burke"
+    ],
+    "summary": "A survey of the contributions to the Special Topic on Data-enabled Theoretical Chemistry is given, including a glossary of relevant machine learning terms.",
+    "pdf_url": "https://arxiv.org/pdf/1806.02690v2",
+    "published": "2018-06-07"
   }
 }

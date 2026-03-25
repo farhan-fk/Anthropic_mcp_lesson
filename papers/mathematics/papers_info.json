@@ -88,5 +88,58 @@
     "summary": "The Kadomtsev-Petviiashvili equation is considered as a mathematical\ncaricature of large and rogue waves.",
     "pdf_url": "http://arxiv.org/pdf/1403.5365v1",
     "published": "2014-03-21"
+  },
+  "2309.06595v1": {
+    "title": "Points of convergence -- music meets mathematics",
+    "authors": [
+      "Lasse Rempe"
+    ],
+    "summary": "\"Phase-locking\" is a fundamental phenomenon in which coupled or periodically forced oscillators synchronise. The Arnold family of circle maps, which describes a forced oscillator, is the simplest mathematical model of phase-locking and has been studied intensively since its introduction in the 1960s. The family exhibits regions of parameter space where phase-locking phenomena can be observed. A long-standing question asked whether \"hyperbolic\" parameters~-- those whose behaviour is dominated by periodic attractors, and which are therefore stable under perturbation~-- are dense within the family. A positive answer was given in 2015 by van Strien and the author, which implies that, no matter how chaotic a map within the family may behave, there are always systems with stable behaviour nearby. This research was a focal point of a pioneering collaboration with composer Emily Howard, commencing with Howard's residency in Liverpool's mathematics department in 2015. The collaboration generated impacts on creativity, culture and society, including several musical works by Howard, and lasting influence on artistic practice through a first-of-its-kind centre for science and music. We describe the research and the collaboration, and reflect on the factors that contributed to the latter's success.",
+    "pdf_url": "https://arxiv.org/pdf/2309.06595v1",
+    "published": "2023-09-12"
+  },
+  "2001.00001v2": {
+    "title": "Quantum GestART: Identifying and Applying Correlations between Mathematics, Art, and Perceptual Organization",
+    "authors": [
+      "Maria Mannone",
+      "Federico Favali",
+      "Balandino Di Donato",
+      "Luca Turchet"
+    ],
+    "summary": "Mathematics can help analyze the arts and inspire new artwork. Mathematics can also help make transformations from one artistic medium to another, considering exceptions and choices, as well as artists' individual and unique contributions. We propose a method based on diagrammatic thinking and quantum formalism. We exploit decompositions of complex forms into a set of simple shapes, discretization of complex images, and Dirac notation, imagining a world of \"prototypes\" that can be connected to obtain a fine or coarse-graining approximation of a given visual image. Visual prototypes are exchanged with auditory ones, and the information (position, size) characterizing visual prototypes is connected with the information (onset, duration, loudness, pitch range) characterizing auditory prototypes. The topic is contextualized within a philosophical debate (discreteness and comparison of apparently unrelated objects), it develops through mathematical formalism, and it leads to programming, to spark interdisciplinary thinking and ignite creativity within STEAM.",
+    "pdf_url": "https://arxiv.org/pdf/2001.00001v2",
+    "published": "2019-12-16"
+  },
+  "1403.6926v1": {
+    "title": "Bridging knowing and proving in mathematics An essay from a didactical perspective",
+    "authors": [
+      "Nicolas Balacheff"
+    ],
+    "summary": "The learning of mathematics starts early but remains far from any theoretical considerations: pupils' mathematical knowledge is first rooted in pragmatic evidence or conforms to procedures taught. However, learners develop a knowledge which they can apply in significant problem situations, and which is amenable to falsification and argumentation. They can validate what they claim to be true but using means generally not conforming to mathematical standards. Here, I analyze how this situation underlies the epistemological and didactical complexities of teaching mathematical proof. I show that the evolution of the learners' understanding of what counts as proof in mathematics implies an evolution of their knowing of mathematical concepts. The key didactical point is not to persuade learners to accept a new formalism but to have them understand how mathematical proof and statements are tightly related within a common framework; that is, a mathematical theory. I address this aim by modeling the learners' way of knowing in terms of a dynamic, homeostatic system. I discuss the roles of different semiotic systems, of the types of actions the learners perform and of the controls they implement in constructing or validating knowledge. Particularly with modern technological aids, this model provides a basis designing didactical situations to help learners bridge the gap between pragmatics and theory.",
+    "pdf_url": "https://arxiv.org/pdf/1403.6926v1",
+    "published": "2014-03-27"
+  },
+  "1107.4721v2": {
+    "title": "mizar-items: Exploring fine-grained dependencies in the Mizar Mathematical Library",
+    "authors": [
+      "Jesse Alama"
+    ],
+    "summary": "The Mizar Mathematical Library (MML) is a rich database of formalized mathematical proofs (see http://mizar.org). Owing to its large size (it contains more than 1100 \"articles\" summing to nearly 2.5 million lines of text, expressing more than 50000 theorems and 10000 definitions using more than 7000 symbols), the nature of its contents (the MML is slanted toward pure mathematics), and its classical foundations (first-order logic, set theory, natural deduction), the MML is an especially attractive target for research on foundations of mathematics. We have implemented a system, mizar-items, on which a variety of such foundational experiements can be based. The heart of mizar-items is a method for decomposing the contents of the MML into fine-grained \"items\" (e.g., theorem, definition, notation, etc.) and computing dependency relations among these items. mizar-items also comes equipped with a website for exploring these dependencies and interacting with them.",
+    "pdf_url": "https://arxiv.org/pdf/1107.4721v2",
+    "published": "2011-07-24"
+  },
+  "1107.3212v1": {
+    "title": "Licensing the Mizar Mathematical Library",
+    "authors": [
+      "Jesse Alama",
+      "Michael Kohlhase",
+      "Adam Naumowicz",
+      "Piotr Rudnicki",
+      "Josef Urban",
+      "Lionel Mamane"
+    ],
+    "summary": "The Mizar Mathematical Library (MML) is a large corpus of formalised mathematical knowledge. It has been constructed over the course of many years by a large number of authors and maintainers. Yet the legal status of these efforts of the Mizar community has never been clarified. In 2010, after many years of loose deliberations, the community decided to investigate the issue of licensing the content of the MML, thereby clarifying and crystallizing the status of the texts, the text's authors, and the library's long-term maintainers. The community has settled on a copyright and license policy that suits the peculiar features of Mizar and its community. In this paper we discuss the copyright and license solutions. We offer our experience in the hopes that the communities of other libraries of formalised mathematical knowledge might take up the legal and scientific problems that we addressed for Mizar.",
+    "pdf_url": "https://arxiv.org/pdf/1107.3212v1",
+    "published": "2011-07-16"
   }
 }

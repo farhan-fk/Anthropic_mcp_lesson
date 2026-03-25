@@ -11,7 +11,7 @@ anthropic = anthropic.Anthropic()
 def process_query(query):
     messages = [{'role':'user', 'content':query}]
     response = anthropic.messages.create(max_tokens = 2024,
-                                  model = 'claude-3-7-sonnet-20250219', 
+                                  model = 'claude-3-haiku-20240307', 
                                   tools = tools,
                                   messages = messages)
     process_query = True
@@ -44,7 +44,7 @@ def process_query(query):
                                   ]
                                 })
                 response = anthropic.messages.create(max_tokens = 2024,
-                                  model = 'claude-3-7-sonnet-20250219', 
+                                  model = 'claude-3-haiku-20240307', 
                                   tools = tools,
                                   messages = messages) 
                 

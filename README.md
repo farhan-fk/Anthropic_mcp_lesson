@@ -55,7 +55,16 @@ pip install fastmcp
 pip install python-dotenv
 
 # Required Node.js packages (for MCP Inspector)
-npx @modelcontextprotocol/inspector
+npx @modelcontextprotocol/inspectorcd C:/Users/ffarh/OneDrive/Desktop/MCP
+python -m venv venv
+source venv/Scripts/activate
+pip install arxiv mcp anthropic python-dotenvcd C:/Users/ffarh/OneDrive/Desktop/MCP
+python -m venv venv
+source venv/Scripts/activate
+pip install arxiv mcp anthropic python-dotenvcd C:/Users/ffarh/OneDrive/Desktop/MCP
+python -m venv venv
+source venv/Scripts/activate
+pip install arxiv mcp anthropic python-dotenv
 ```
 
 ### Environment Setup
