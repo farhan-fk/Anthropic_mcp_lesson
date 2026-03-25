@@ -1,0 +1,59 @@
+MCP SERVER TEST QUERIES
+========================
+
+CONNECTED SERVERS (5 Active)
+-----------------------------
+
+1. FAR RESEARCH ASSISTANT (Your Custom Server)
+-----------------------------------------------
+Search for papers on "quantum computing" and show me the results
+Find 3 papers about machine learning
+Search for papers on "neural networks" with 5 results
+Get information about paper ID 2301.12345
+
+
+2. FETCH SERVER
+---------------
+Fetch https://www.upgrad.com/ and show me the content
+Get the HTML from https://www.upgrad.com/
+
+
+
+3. SQLITE SERVER
+----------------
+
+Show me all tables in the sqlite database
+List all available tables
+Describe the structure of a table
+
+
+4. MEMORY SERVER
+----------------
+Remember that my favorite programming language is Python
+Save this fact: I prefer using Claude for coding assistance
+Create an entity for my learning journey
+Search for nodes related to programming
+
+
+5. EVERYTHING SERVER (NEW!)
+---------------------------
+Ge
+quiList environment variables
+Check available commands
+Show system utilities
+
+
+RECOMMENDED TESTING ORDER:
+1. Test FETCH server (simplest, web requests)
+2. Test your FAR_RESEARCH_ASSISTANT (custom server)
+3. Try SQLITE server (database operations)
+4. Try MEMORY server (knowledge graph)
+5. Explore EVERYTHING server (system utilities)
+
+
+QUICK TEST QUERIES:
+-------------------
+Fetch content https://www.upgrad.com/
+Search for 2 courses about artificial intelligence
+
+

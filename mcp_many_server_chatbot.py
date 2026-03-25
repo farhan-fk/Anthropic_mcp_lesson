@@ -1,5 +1,6 @@
 
-
+# in the previous lesson, we had a single MCP server
+# here we will connect to multiple MCP servers, we will connect to refrence server on anthropic github respository
 
 from dotenv import load_dotenv
 from anthropic import Anthropic
@@ -74,7 +75,7 @@ class MCP_ChatBot:
     async def process_query(self, query):
         messages = [{'role':'user', 'content':query}]
         response = self.anthropic.messages.create(max_tokens = 2024,
-                                      model = 'claude-3-7-sonnet-20250219',
+                                      model = 'claude-3-haiku-20240307',
                                       tools = self.available_tools,
                                       messages = messages)
         process_query = True
@@ -100,17 +101,32 @@ class MCP_ChatBot:
                     session = self.tool_to_session[tool_name] # new
                     result = await session.call_tool(tool_name, arguments=tool_args)
 
+                    # Extract text content from the tool result
+                    tool_result_content = []
+                    for content_item in result.content:
+                        if hasattr(content_item, 'text'):
+                            tool_result_content.append({
+                                "type": "text",
+                                "text": content_item.text
+                            })
+                        else:
+                            # Handle other content types if needed
+                            tool_result_content.append({
+                                "type": "text",
+                                "text": str(content_item)
+                            })
+
                     messages.append({"role": "user",
                                       "content": [
                                           {
                                               "type": "tool_result",
                                               "tool_use_id":tool_id,
-                                              "content": result.content
+                                              "content": tool_result_content
                                           }
                                       ]
                                     })
                     response = self.anthropic.messages.create(max_tokens = 2024,
-                                      model = 'claude-3-7-sonnet-20250219',
+                                      model = 'claude-3-haiku-20240307',
                                       tools = self.available_tools,
                                       messages = messages) 
                     

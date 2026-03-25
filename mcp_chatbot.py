@@ -26,7 +26,7 @@ class MCP_ChatBot:
     async def process_query(self, query):
         messages = [{'role':'user', 'content':query}]
         response = self.anthropic.messages.create(max_tokens = 2024,
-                                      model = 'claude-3-7-sonnet-20250219', 
+                                      model = 'claude-3-haiku-20240307', 
                                       tools = self.available_tools, # tools exposed to the LLM
                                       messages = messages)
         process_query = True
@@ -61,7 +61,7 @@ class MCP_ChatBot:
                                       ]
                                     })
                     response = self.anthropic.messages.create(max_tokens = 2024,
-                                      model = 'claude-3-7-sonnet-20250219', 
+                                      model = 'claude-3-haiku-20240307', 
                                       tools = self.available_tools,
                                       messages = messages) 
                     

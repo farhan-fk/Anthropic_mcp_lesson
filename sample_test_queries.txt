@@ -1,0 +1,195 @@
+==========================================================
+MCP CHATBOT TEST QUERIES
+==========================================================
+
+=== 1. RESEARCH SERVER TESTS (Your Custom Server) ===
+
+Query 1: Basic Paper Search
+----------------------------
+Search for 5 papers about 'machine learning' on arXiv.
+
+Query 2: Specific Topic Search
+-------------------------------
+Find recent papers on 'natural language processing' and give me a summary of their titles.
+
+Query 3: Extract Paper Info
+----------------------------
+Search for papers on 'deep learning' and then extract detailed information about the first paper ID you found.
+
+Query 4: Multiple Operations
+-----------------------------
+Find 3 papers about 'computer vision', then extract info for all of them and summarize the key findings.
+
+
+=== 2. FILESYSTEM SERVER TESTS ===
+
+Query 5: Create Text File
+--------------------------
+Create a new file called 'todo.txt' with the following tasks:
+1. Review MCP documentation
+2. Test all server connections
+3. Build sample chatbot
+4. Deploy to production
+
+Query 6: Create JSON File
+--------------------------
+Create a file named 'config.json' with this content:
+{
+  "app_name": "MCP Test App",
+  "version": "1.0.0",
+  "debug_mode": true
+}
+
+Query 7: Read and List Files
+-----------------------------
+List all Python files in the current directory and show me the first 10 lines of mcp_chatbot.py.
+
+Query 8: Create Multiple Files
+-------------------------------
+Create three files: 'note1.txt' with "First note", 'note2.txt' with "Second note", and 'note3.txt' with "Third note".
+
+Query 9: File Search
+---------------------
+Search for all files containing the word 'FastMCP' in the current directory.
+
+
+=== 3. SQLITE DATABASE TESTS ===
+
+Query 10: Create Sample Database
+---------------------------------
+Create a database with a 'books' table having columns: id, title, author, year, rating. 
+Insert 5 sample books and show all records.
+
+Query 11: Database Operations
+------------------------------
+Create a 'employees' table with id, name, department, salary columns. 
+Add 4 employees from different departments. 
+Then show me all employees earning more than $50,000.
+
+Query 12: Complex Query
+-----------------------
+Create a 'sales' table with id, product, quantity, price columns. 
+Insert 6 sales records. 
+Calculate the total revenue and show products sorted by revenue.
+
+Query 13: Join Operations
+--------------------------
+Create two tables: 'customers' (id, name) and 'orders' (id, customer_id, product, amount).
+Add sample data and show all orders with customer names.
+
+
+=== 4. MEMORY SERVER TESTS ===
+
+Query 14: Store Information
+----------------------------
+Remember that my favorite programming language is Python and I'm working on an MCP chatbot project.
+
+Query 15: Recall Information
+-----------------------------
+What do you remember about my programming preferences?
+
+Query 16: Store Complex Data
+-----------------------------
+Store this: I have three ongoing projects - MCP Chatbot (70% complete), Database Manager (40% complete), and Web Scraper (20% complete).
+
+
+=== 5. FETCH SERVER TESTS (Web Content) ===
+
+Query 17: Fetch Webpage
+------------------------
+Fetch the content from https://example.com and summarize what you find.
+
+Query 18: Fetch API Data
+-------------------------
+Fetch data from https://api.github.com/users/octocat and tell me about this user.
+
+
+=== 6. COMBINED MULTI-SERVER TESTS ===
+
+Query 19: Research + File Creation
+-----------------------------------
+Search for 3 papers on 'artificial intelligence', then create a file called 'ai_papers.txt' 
+with a list of all the paper titles and authors.
+
+Query 20: Database + Research
+------------------------------
+Search for papers on 'neural networks', create a database table called 'papers' to store them 
+(with columns: id, title, authors, year), and insert all found papers into the database.
+
+Query 21: Fetch + File + Database
+----------------------------------
+Fetch content from https://jsonplaceholder.typicode.com/users, 
+save it to a file called 'users_data.json', 
+and also create a database table to store the user information.
+
+Query 22: Everything Combined
+------------------------------
+1. Search for 2 papers on 'quantum computing'
+2. Remember that I'm researching quantum computing
+3. Create a file 'quantum_research.txt' with the paper titles
+4. Create a database table to track my research papers
+5. Insert the papers into the database
+
+Query 23: Memory + Research + File
+-----------------------------------
+Remember that I'm interested in reinforcement learning. 
+Then search for papers on that topic and create a summary file 
+called 'my_research_interests.txt' with the findings.
+
+
+=== 7. ERROR HANDLING TESTS ===
+
+Query 24: Invalid Topic
+------------------------
+Search for papers on 'xyzabc123notarealtopic' and tell me what happens.
+
+Query 25: File Permission Test
+-------------------------------
+Try to create a file in a location you don't have access to.
+
+
+=== 8. PRACTICAL USE CASES ===
+
+Query 26: Research Assistant
+-----------------------------
+I'm writing a paper on transformer models. Find relevant papers, 
+create a bibliography file, and store the references in a database for easy access.
+
+Query 27: Project Documentation
+--------------------------------
+Create a project documentation file called 'PROJECT_OVERVIEW.md' with sections for:
+- Project Name: MCP Research Assistant
+- Purpose: Automated research paper discovery
+- Technologies: Python, FastMCP, arXiv API
+- Status: In Development
+
+Query 28: Data Analysis Setup
+------------------------------
+Create a database for tracking research papers with tables for papers, authors, and citations.
+Then add 3 sample papers with their authors.
+
+Query 29: Knowledge Management
+-------------------------------
+Remember my research areas: AI, Machine Learning, NLP. 
+Search for one paper in each area, 
+create a structured database to organize them, 
+and generate a summary report file.
+
+Query 30: Comprehensive Test
+-----------------------------
+Show me all available tools across all connected MCP servers 
+and demonstrate one capability from each server.
+
+==========================================================
+END OF TEST QUERIES
+==========================================================
+
+TIPS FOR TESTING:
+- Start with simple queries (1-5) to verify basic functionality
+- Progress to medium complexity (6-15) for single-server features
+- Try multi-server queries (19-23) to test integration
+- Use practical scenarios (26-30) for real-world applications
+- Monitor the terminal for tool execution details
+- Check the papers/ directory for research results
+- Verify data.db for database operations
+- Look for created files in the current directory

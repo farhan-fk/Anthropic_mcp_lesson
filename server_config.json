@@ -2,19 +2,32 @@
   "mcpServers": {
     "far_research_assistant": {
       "command": "python",
-      "args": ["mcp_project_far/research_server.py"]
+      "args": ["C:\\Users\\ffarh\\OneDrive\\Desktop\\MCP\\mcp_project_far\\research_server.py"]
     },
-    "filesystem": {
-      "command": "npx",
-      "args": ["-y", "@modelcontextprotocol/server-filesystem", "C:/Users/ffarh/OneDrive/Desktop/langgraph/MCP"]
+    "document_intelligence": {
+      "command": "python",
+      "args": ["C:\\Users\\ffarh\\OneDrive\\Desktop\\MCP\\mcp_project_far\\document_server.py"]
     },
     "fetch": {
-      "command": "python",
-      "args": ["-m", "mcp_server_fetch"]
+      "command": "uvx",
+      "args": ["mcp-server-fetch"]
+    },
+    "sqlite": {
+      "command": "uvx",
+      "args": ["mcp-server-sqlite", "--db-path", "C:\\Users\\ffarh\\OneDrive\\Desktop\\MCP\\data.db"]
     },
     "memory": {
       "command": "npx",
       "args": ["-y", "@modelcontextprotocol/server-memory"]
+    },
+    "everything": {
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-everything"]
+    },
+    "filesystem": {
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-filesystem", "C:\\Users\\ffarh\\OneDrive\\Desktop\\MCP"]
     }
+ 
   }
 }
